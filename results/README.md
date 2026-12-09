@@ -8,9 +8,9 @@ Read `RESULTS_README.md` before using these files.
 
 | File | Contents |
 |---|---|
-| `jwt-inv.json` | Scan of JWT-INV — 16 findings (see note below). |
-| `spring-petclinic.json` | Scan of spring-petclinic — 2 findings. |
-| `piggymetrics.json` | Scan of piggymetrics — 5 findings. |
+| `jwt-inv.json` | Scan of JWT-INV - 16 findings (see note below). |
+| `spring-petclinic.json` | Scan of spring-petclinic - 2 findings. |
+| `piggymetrics.json` | Scan of piggymetrics - 5 findings. |
 | `RESULTS_README.md` | Provenance: what was run, where, and what matches the paper. |
 | `MEASUREMENT_REPORT.md` | Full run detail (environment, commands, per-run counts). |
 

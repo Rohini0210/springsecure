@@ -63,19 +63,4 @@ The `file` fields contain absolute paths from the measurement machine
 exist on another machine. The file names, line numbers, rule names and
 severities are the meaningful content.
 
-## What is still missing
 
-- The i7-machine JSONs (`jwt.json`, `petclinic.json`, `piggymetrics.json`
-  in the §4 commands) do not exist anywhere — they were never saved or
-  uploaded. To get JSONs whose timings match Table 6 exactly, re-run the
-  three §4 commands on the i7/Ubuntu machine.
-- The CVA / SCA / SRA benchmarks, their OpenAPI specifications and their
-  scan results are not in this package. They are not in the public
-  repository either. Those go in `benchmarks/` and `results/` separately
-  when the team can provide them.
-
-## How to add this to the repository
-
-Copy the three `.json` files and this README into the repository's
-`results/` folder (replacing the placeholder README there is fine — keep
-this file as the record of where the numbers came from).

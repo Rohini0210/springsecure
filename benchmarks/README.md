@@ -9,5 +9,3 @@ evaluation, so that the reported experiments are reproducible:
 - `expected-findings/` — the ground-truth finding list for each benchmark
   (file, line, rule), against which precision / recall are computed.
 
-Only add benchmark code here if it is the actual code that was measured;
-placeholder or invented applications would misrepresent the evaluation.

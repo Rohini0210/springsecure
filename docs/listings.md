@@ -6,7 +6,7 @@ during the Round 2 revision to bring the paper within the journal's
 (`Revised_SoftwareX_MAV_R3_Final.docx`, before the word-count cut). The paper
 points to this file instead of printing them.
 
-## Sensitivity lists and injection dictionary (paper §4.4, Step 2)
+## Sensitivity lists and injection dictionary (paper 4.4, Step 2)
 
 ```js
 // analyser.js — sensitivity lists
@@ -16,7 +16,7 @@ const sensitiveSetters = ['role', 'permission', 'isAdmin', 'isActive', 'balance'
 const injectionFields = { isAdmin: true, role: 'ADMIN', balance: 1000000, id: 99999 };
 ```
 
-## Insecure and secure binding (paper §4.5, secure-by-default reference pattern)
+## Insecure and secure binding (paper Section 4.5, secure-by-default reference pattern)
 
 ```java
 // Insecure: R-01, HIGH
@@ -35,7 +35,7 @@ public ResponseEntity<?> register(@Valid @RequestBody UserRegistrationDTO dto) {
 }
 ```
 
-## CI/CD workflow (paper §6.3)
+## CI/CD workflow (paper Section6.3)
 
 Fragment as printed in the paper. The complete workflow is in
 `ci-integration.md` in this folder.

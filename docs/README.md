@@ -1,10 +1,6 @@
 ## Documentation – Supplementary Material Excluded from the Manuscript
 
-The journal paper (SoftwareX, 10 pages) is short by design. This folder
-preserves the material that was cut from it for length during the Round 2
-revision, so it is not lost. Everything here is copied verbatim from the
-pre-cut manuscript or from the tool
-source in this repository — nothing is reconstructed from memory.
+The SoftwareX manuscript (10 pages) was intentionally kept concise to meet the journal's length requirements. This folder retains the content removed during the Round 2 revision for reference and future use. All materials are reproduced verbatim from the original manuscript before editing or from the corresponding tool source files in this repository. No content has been recreated or reconstructed.
 
 ## Contents
 

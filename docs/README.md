@@ -1,4 +1,4 @@
-# Documentation — material cut from the paper
+## Documentation – Supplementary Material Excluded from the Manuscript
 
 The journal paper (SoftwareX, 10 pages) is short by design. This folder
 preserves the material that was cut from it for length during the Round 2
@@ -24,5 +24,5 @@ the paper* (schema-aware payloads, spec-based candidates). The implemented
 dynamic scanner (`dynamic-scanner.js`) is simpler: it sends one fixed
 injection payload and confirms only by response reflection, and static
 findings carry no endpoint metadata, so `--url` records real R-01 candidates
-as inconclusive. The paper (§4.4, §5.4, §6.1) says this openly. Do not read
+as inconclusive. The paper (Section 4.4, 5.4, 6.1) says this openly. Do not read
 the transcripts as output of the current CLI.
